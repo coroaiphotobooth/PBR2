@@ -1,0 +1,7 @@
+{
+  "name": "FINAL APP PHOTOBOOTH V2  2.1.1",
+  "description": "Tambah opsi video dari seedance",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
